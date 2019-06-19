@@ -3,7 +3,7 @@
 ### Heading 3
 
 ## Hello
-![](blob/master/images/Arrow_Shiratech_ADI_logos.jpg)
+![](https://github.com/sgm6733/test1/blob/master/images/Arrow_Shiratech_ADI_logos.jpg)
 ### typed myself
 
 Here is my list:
