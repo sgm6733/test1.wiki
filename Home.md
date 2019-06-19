@@ -15,6 +15,6 @@ Here is my list:
 Here is my numbered list:
 1. step one
 2. step two
-  1. indented
-    1. indented further
-  2. step two, indented and second step within step two
+    1. indented
+        1. indented further
+    2. step two, indented and second step within step two
