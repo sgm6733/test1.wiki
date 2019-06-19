@@ -20,6 +20,6 @@ Here is my numbered list:
     2. step two, indented and second step within step two
 
 
-Link to [google](http://www.google.com).
+Link to [google](http://www.google.com).  
 Link to [apple](http://www.apple.com).
 Link to [anion](http://www.anionmarketing.com).
